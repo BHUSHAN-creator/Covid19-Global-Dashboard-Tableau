@@ -1,0 +1,178 @@
+
+Final Task-
+
+Dataset------>covid19
+
+Time----->8:30 To 10:00
+
+KPI Cards
+Create these KPI Cards:
+
+ Total Cases     ------>      SUM(Cases.Total)     
+ Total Deaths   ------>      SUM(Deaths.Total)    
+ Total Recovered ----->      SUM(Cases.Recovered) 
+ Total Active Cases ----->   SUM(Cases.Active)    
+ Total Population    ----->  SUM(Population)      
+
+
+1.Total Cases by Continent
+Rows
+Continent
+
+Columns
+SUM(Cases.Total)
+
+Marks
+Bar
+Sort Descending.
+
+
+2.Top 10 Countries by Cases
+Rows
+Country
+
+Columns
+SUM(Cases.Total)
+
+Filter
+Top 10
+
+Marks
+Bar
+
+Color by Total Cases.
+
+
+3. Active vs Recovered
+Rows
+Country
+
+Columns
+Measure Values
+
+Measure Names
+Cases.Active
+Cases.Recovered
+
+
+Marks
+Stacked Bar
+
+
+
+4. Death Rate
+
+Create Calculated Field
+
+Death Rate
+SUM([Deaths.Total])
+/
+SUM([Cases.Total])
+
+Format
+Percentage
+
+Rows
+Country
+
+Columns
+Death Rate
+
+
+5. Daily New Cases
+Columns
+Day
+
+Rows
+SUM(Cases.New)
+
+Marks
+Line
+
+
+
+6. Daily New Deaths
+Columns
+Day
+
+Rows
+SUM(Deaths.New)
+
+Marks
+Line
+
+
+7. Filled Map
+Double Click Country
+
+Then
+
+Color
+SUM(Cases.Total)
+
+
+
+
+Filters
+
+Add these as Show Filter:
+Country
+Continent
+Day
+
+Apply to All Worksheets
+
+
+
+Dashboard Size
+1200 × 850
+
+
+In Dashboard Color Format
+
+Background -----------> Dark Navy 
+ KPI Cards ----------->  Blue      
+ Cases     ----------->  Orange    
+ Deaths    ----------->  Red       
+ Recovered ----------->  Green     
+ Active    ----------->  Yellow    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
